@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-88 -68 802 520" width="802" role="img" aria-label="Workflow: Primary DNS to TSIG transfer; TSIG transfer to AD forest; AD forest to Web vhosts; Web vhosts to Join clients; Join clients to Kerberos login; Kerberos login to HTTPS access; HTTPS access to Failover test">
+<style>text{font:600 13px sans-serif;fill:#e6edf3;text-anchor:middle}.l{fill:none;stroke:#58a6ff;stroke-width:2.5;stroke-dasharray:8 6;animation:f 1s linear infinite}.b{animation:b 3s ease-in-out infinite}@keyframes f{to{stroke-dashoffset:-14}}@keyframes b{50%{transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){.l,.b{animation:none}.p{display:none}}</style>
+<rect x="-88" y="-68" width="802" height="520" rx="12" fill="#0d1117"/>
+<polygon points="-57.2,38.0 0.0,71.0 0.0,57.0 -57.2,24.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="57.2,38.0 0.0,71.0 0.0,57.0 57.2,24.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="0.0,-9.0 57.2,24.0 0.0,57.0 -57.2,24.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="31.2,89.0 88.3,122.0 88.3,88.0 31.2,55.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="145.5,89.0 88.3,122.0 88.3,88.0 145.5,55.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="88.3,22.0 145.5,55.0 88.3,88.0 31.2,55.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="119.5,140.0 176.7,173.0 176.7,119.0 119.5,86.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="233.8,140.0 176.7,173.0 176.7,119.0 233.8,86.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="176.7,53.0 233.8,86.0 176.7,119.0 119.5,86.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="207.8,191.0 265.0,224.0 265.0,150.0 207.8,117.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="322.2,191.0 265.0,224.0 265.0,150.0 322.2,117.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="265.0,84.0 322.2,117.0 265.0,150.0 207.8,117.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="296.2,242.0 353.3,275.0 353.3,181.0 296.2,148.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="410.5,242.0 353.3,275.0 353.3,181.0 410.5,148.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="353.3,115.0 410.5,148.0 353.3,181.0 296.2,148.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="384.5,293.0 441.7,326.0 441.7,212.0 384.5,179.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="498.8,293.0 441.7,326.0 441.7,212.0 498.8,179.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="441.7,146.0 498.8,179.0 441.7,212.0 384.5,179.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="472.8,344.0 530.0,377.0 530.0,243.0 472.8,210.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="587.2,344.0 530.0,377.0 530.0,243.0 587.2,210.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="530.0,177.0 587.2,210.0 530.0,243.0 472.8,210.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="561.2,395.0 618.3,428.0 618.3,274.0 561.2,241.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="675.5,395.0 618.3,428.0 618.3,274.0 675.5,241.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="618.3,208.0 675.5,241.0 618.3,274.0 561.2,241.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<g class="b" style="animation-delay:-0.0s">
+<polygon points="-41.6,24.0 0.0,48.0 0.0,18.0 -41.6,-6.0" fill="#161b22" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="41.6,24.0 0.0,48.0 0.0,18.0 41.6,-6.0" fill="#0d1117" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="0.0,-30.0 41.6,-6.0 0.0,18.0 -41.6,-6.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-0.4s">
+<polygon points="46.8,55.0 88.3,79.0 88.3,49.0 46.8,25.0" fill="#161b22" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="129.9,55.0 88.3,79.0 88.3,49.0 129.9,25.0" fill="#0d1117" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="88.3,1.0 129.9,25.0 88.3,49.0 46.8,25.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-0.8s">
+<polygon points="135.1,86.0 176.7,110.0 176.7,80.0 135.1,56.0" fill="#161b22" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="218.2,86.0 176.7,110.0 176.7,80.0 218.2,56.0" fill="#0d1117" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="176.7,32.0 218.2,56.0 176.7,80.0 135.1,56.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-1.2s">
+<polygon points="223.4,117.0 265.0,141.0 265.0,111.0 223.4,87.0" fill="#161b22" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="306.6,117.0 265.0,141.0 265.0,111.0 306.6,87.0" fill="#0d1117" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="265.0,63.0 306.6,87.0 265.0,111.0 223.4,87.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-1.6s">
+<polygon points="311.8,148.0 353.3,172.0 353.3,142.0 311.8,118.0" fill="#161b22" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="394.9,148.0 353.3,172.0 353.3,142.0 394.9,118.0" fill="#0d1117" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="353.3,94.0 394.9,118.0 353.3,142.0 311.8,118.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-2.0s">
+<polygon points="400.1,179.0 441.7,203.0 441.7,173.0 400.1,149.0" fill="#161b22" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="483.2,179.0 441.7,203.0 441.7,173.0 483.2,149.0" fill="#0d1117" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="441.7,125.0 483.2,149.0 441.7,173.0 400.1,149.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-2.4s">
+<polygon points="488.4,210.0 530.0,234.0 530.0,204.0 488.4,180.0" fill="#161b22" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="571.6,210.0 530.0,234.0 530.0,204.0 571.6,180.0" fill="#0d1117" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="530.0,156.0 571.6,180.0 530.0,204.0 488.4,180.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-2.8s">
+<polygon points="576.8,241.0 618.3,265.0 618.3,235.0 576.8,211.0" fill="#161b22" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="659.9,241.0 618.3,265.0 618.3,235.0 659.9,211.0" fill="#0d1117" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="618.3,187.0 659.9,211.0 618.3,235.0 576.8,211.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.45"/>
+</g>
+<rect x="-64.0" y="-43.0" width="128" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="0.0" y="-28.0">1. Primary DNS</text>
+<rect x="16.3" y="-12.0" width="144" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="88.3" y="3.0">2. TSIG transfer</text>
+<rect x="120.7" y="19.0" width="112" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="176.7" y="34.0">3. AD forest</text>
+<rect x="205.0" y="50.0" width="120" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="265.0" y="65.0">4. Web vhosts</text>
+<rect x="285.3" y="81.0" width="136" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="353.3" y="96.0">5. Join clients</text>
+<rect x="365.7" y="112.0" width="152" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="441.7" y="127.0">6. Kerberos login</text>
+<rect x="462.0" y="143.0" width="136" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="530.0" y="158.0">7. HTTPS access</text>
+<rect x="546.3" y="174.0" width="144" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="618.3" y="189.0">8. Failover test</text>
+<path class="l" d="M0.0,-6.0 L88.3,25.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M0.0,-6.0 L88.3,25.0" dur="1.2s" begin="0.0s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="0.0s"/></circle>
+<path class="l" d="M88.3,25.0 L176.7,56.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M88.3,25.0 L176.7,56.0" dur="1.2s" begin="1.2s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="1.2s"/></circle>
+<path class="l" d="M176.7,56.0 L265.0,87.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M176.7,56.0 L265.0,87.0" dur="1.2s" begin="2.4s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="2.4s"/></circle>
+<path class="l" d="M265.0,87.0 L353.3,118.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M265.0,87.0 L353.3,118.0" dur="1.2s" begin="3.5999999999999996s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="3.5999999999999996s"/></circle>
+<path class="l" d="M353.3,118.0 L441.7,149.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M353.3,118.0 L441.7,149.0" dur="1.2s" begin="4.8s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="4.8s"/></circle>
+<path class="l" d="M441.7,149.0 L530.0,180.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M441.7,149.0 L530.0,180.0" dur="1.2s" begin="6.0s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="6.0s"/></circle>
+<path class="l" d="M530.0,180.0 L618.3,211.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M530.0,180.0 L618.3,211.0" dur="1.2s" begin="7.199999999999999s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="7.199999999999999s"/></circle>
+</svg>

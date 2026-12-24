@@ -1,0 +1,5 @@
+{"zones":[{"name":"Identity","nodes":["dc01 .10"]},
+{"name":"DNS","nodes":["ns1 primary .20","ns2 secondary .21"]},
+{"name":"Web","nodes":["web01 .30-.33"]},
+{"name":"Clients","nodes":["winclient .100","linuxclient .101"]}],
+"links":[["ns1 primary .20","ns2 secondary .21"],["dc01 .10","ns1 primary .20"],["ns2 secondary .21","web01 .30-.33"],["web01 .30-.33","winclient .100"],["web01 .30-.33","linuxclient .101"]]}
