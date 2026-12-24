@@ -1,0 +1,28 @@
+$TTL 86400
+@   IN  SOA ns1.example.local. admin.example.local. (
+        2026122401 ; serial (raise on every change)
+        3600       ; refresh
+        1800       ; retry
+        604800     ; expire
+        3600 )     ; negative-caching TTL
+
+    IN  NS  ns1.example.local.
+    IN  NS  ns2.example.local.
+
+ns1     IN A 192.168.10.20
+ns2     IN A 192.168.10.21
+web01   IN A 192.168.10.30
+
+; Name-based virtual hosts (shared address)
+site1   IN A 192.168.10.30
+site2   IN A 192.168.10.30
+site3   IN A 192.168.10.30
+
+; IP-based virtual hosts
+app1    IN A 192.168.10.31
+app2    IN A 192.168.10.32
+app3    IN A 192.168.10.33
+
+; Delegation of the Active Directory child zone
+corp    IN NS ns1.example.local.
+corp    IN NS ns2.example.local.

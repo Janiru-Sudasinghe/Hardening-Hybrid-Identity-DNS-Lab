@@ -1,0 +1,20 @@
+$TTL 86400
+@   IN  SOA ns1.example.local. admin.example.local. (
+        2026122401 ; serial (raise on every change)
+        3600       ; refresh
+        1800       ; retry
+        604800     ; expire
+        3600 )     ; negative-caching TTL
+
+    IN  NS  ns1.example.local.
+    IN  NS  ns2.example.local.
+
+10   IN PTR dc01.corp.example.local.
+20   IN PTR ns1.example.local.
+21   IN PTR ns2.example.local.
+30   IN PTR web01.example.local.
+31   IN PTR app1.example.local.
+32   IN PTR app2.example.local.
+33   IN PTR app3.example.local.
+100  IN PTR winclient.corp.example.local.
+101  IN PTR linuxclient.corp.example.local.

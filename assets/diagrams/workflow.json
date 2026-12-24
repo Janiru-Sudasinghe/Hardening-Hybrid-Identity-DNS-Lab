@@ -1,0 +1,1 @@
+{"steps":[{"name":"Primary DNS"},{"name":"TSIG transfer"},{"name":"AD forest"},{"name":"Web vhosts"},{"name":"Join clients"},{"name":"Kerberos login"},{"name":"HTTPS access"},{"name":"Failover test"}]}

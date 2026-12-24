@@ -1,0 +1,23 @@
+PASS  primary config and zones load
+PASS  secondary config parses
+PASS  TSIG transfer creates all 3 zone files
+PASS  secondary answers site1
+PASS  linuxclient forward record
+PASS  winclient reverse record
+PASS  AD LDAP SRV record
+PASS  unsigned zone transfer is refused
+PASS  external recursion is refused
+PASS  detection script reports the refused transfer
+PASS  secondary still answers with primary stopped
+PASS  Apache config syntax
+PASS  site1 served over HTTP
+PASS  site2 served over HTTP
+PASS  site3 served over HTTP
+PASS  app1 served over HTTP
+PASS  app2 served over HTTP
+PASS  app3 HTTPS validates against its certificate
+PASS  app3 HTTP redirects to HTTPS
+PASS  TLS 1.1 is rejected
+PASS  server version is hidden
+PASS  HSTS header sent
+PASS  TRACE is disabled

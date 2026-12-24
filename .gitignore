@@ -1,0 +1,10 @@
+*.key
+*.pem
+*.crt
+*.pfx
+*.keytab
+*.orig
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
