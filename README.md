@@ -337,7 +337,7 @@ Limitations:
 - [RFC 6762: Multicast DNS](https://www.rfc-editor.org/rfc/rfc6762)
 
 ## Author
-**Janiru Sudasinghe**, sole author. [GitHub](https://github.com/Janiru-Sudasinghe)
+**Janiru Sudasinghe**: [GitHub](https://github.com/Janiru-Sudasinghe) · [LinkedIn](https://www.linkedin.com/in/janiru-sudasinghe/)
 
 ## License
-[MIT](LICENSE)
+Released under the [MIT License](LICENSE).
